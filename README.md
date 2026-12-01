@@ -15,9 +15,9 @@
 
 **技术栈介绍**
 
-- 前端：Html CSS JS Vue
-- 后端：JavaSE  JavaWeb Springboot 
-- 操作系统Linux
+- 前端：Vue，react
+- 后端：Springboot 
+- 操作系统：Ubuntu
 - 数据库：MySQL
 
 
